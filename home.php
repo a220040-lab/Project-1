@@ -79,7 +79,7 @@ ob_start();
     <div class="card-body">
         <h2 class="mb-1">Dashboard</h2>
         <p class="text-muted mb-0">
-            Welcome to IEK0 COMPANY Management System
+            Welcome to NOIRÉ HOODIE Management System
         </p>
     </div>
 </div>

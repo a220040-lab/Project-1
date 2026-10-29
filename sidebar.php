@@ -2,7 +2,7 @@
         <div class="p-4">
           <a href="#" class="navbar-brand">
             <div class="row">
-              <h5 class="">Iekram Company</h5>
+              <h5 class="">NOIRÉ HOODIE</h5>
             </div>
           </a>
  
