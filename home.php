@@ -4,7 +4,7 @@ ob_start();
 
 <style>
     .dashboard-title {
-        border-left: 5px solid #0d6efd !important;
+        border-left: 5px solid #c3a35a !important;
     }
 
     .dashboard-card {
@@ -50,7 +50,7 @@ ob_start();
     }
 
     .welcome-banner {
-        background: linear-gradient(135deg, #0d6efd, #4c91ff);
+        background: linear-gradient(135deg, #B89545, #E0C779);
         color: white;
         border-radius: 12px;
         overflow: hidden;
@@ -62,7 +62,7 @@ ob_start();
         position: absolute;
         width: 180px;
         height: 180px;
-        border: 25px solid rgba(255, 255, 255, 0.12);
+        border: 25px solid rgba(255, 255, 255, 0.15);
         border-radius: 50%;
         right: -35px;
         top: -65px;
@@ -75,7 +75,8 @@ ob_start();
 </style>
 
 <!-- Page Heading -->
-<div class="card shadow border-0 border-start border-5 border-primary mb-4">
+<div class="card shadow border-0 border-start border-5 mb-4"
+     style="border-left-color: #C3A35A !important;">
     <div class="card-body">
         <h2 class="mb-1">Dashboard</h2>
         <p class="text-muted mb-0">
@@ -119,7 +120,8 @@ ob_start();
         </p>
     </div>
 
-    <span class="badge bg-primary">
+    <span class="badge text-dark"
+          style="background-color: #D7BD82;">
         <i class="bi bi-grid me-1"></i> 4 Sections
     </span>
 </div>
@@ -237,7 +239,8 @@ ob_start();
     <div class="card-body p-4">
 
         <div class="d-flex align-items-center mb-3">
-            <i class="bi bi-lightning-charge-fill text-primary fs-4 me-2"></i>
+            <i class="bi bi-lightning-charge-fill fs-4 me-2"
+               style="color: #B89545;"></i>
 
             <div>
                 <h5 class="mb-0">Quick Access</h5>
@@ -279,7 +282,7 @@ ob_start();
 <!-- Footer Note -->
 <div class="text-center text-muted small py-2">
     <i class="bi bi-shield-check me-1"></i>
-    IEK0 COMPANY Management System
+    NOIRÉ HOODIE Management System
     &middot;
     <?= date("Y") ?>
 </div>
