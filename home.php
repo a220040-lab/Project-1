@@ -89,7 +89,7 @@ ob_start();
     <div class="position-relative" style="z-index: 1;">
 
         <span class="text-white-50 text-uppercase small">
-            IEK0 COMPANY
+            NOIRÉ HOODIE
         </span>
 
         <h2 class="fw-bold mt-2 mb-3">
