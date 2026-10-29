@@ -2,7 +2,7 @@
 ob_start();
 ?>
  
-<div class="card shadow border-0 border-start border-5 border-primary mb-4">
+<div class="card shadow border-0 border-start border-5 border-success mb-4">
     <div class="card-body">
         <h2 class="mb-1">Customers</h2>
         <p class="text-muted mb-0">Manage and track all your customers</p>
@@ -15,13 +15,13 @@ ob_start();
         <div class="row g-0 align-items-center mb-3">
             <div class="col">
                 <h5 class="mb-0">
-                    <i class="bi bi-pencil-square text-primary me-2"></i>
+                    <i class="bi bi-pencil-square text-success me-2"></i>
                     Customer Form
                 </h5>
                 <small class="text-muted">Fill in the details of a customer</small>
             </div>
             <div class="col-auto">
-                <span class="badge bg-primary">* Required fields</span>
+                <span class="badge bg-success">* Required fields</span>
             </div>
         </div>
          
@@ -58,7 +58,7 @@ ob_start();
             <hr class="mt-4 mb-3">
              
             <div>
-                <button type="submit" name="create" class="btn btn-primary">
+                <button type="submit" name="create" class="btn btn-success">
                     <i class="bi bi-save me-1"></i>Create
                 </button>
                 <button type="reset" class="btn btn-secondary">
@@ -75,7 +75,7 @@ ob_start();
         <div class="row align-items-center mb-3">
             <div class="col">
                 <h5 class="mb-0">
-                    <i class="bi bi-table text-primary me-2"></i>
+                    <i class="bi bi-table text-success me-2"></i>
                     Customer List
                 </h5>
                 <small class="text-muted">View and manage all customers</small>
