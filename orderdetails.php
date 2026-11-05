@@ -2,7 +2,7 @@
 ob_start();
 ?>
  
-<div class="card shadow border-0 border-start border-5 border-primary mb-4">
+<div class="card shadow border-0 border-start border-5 border-info mb-4">
     <div class="card-body">
         <h2 class="mb-1">Order Details</h2>
         <p class="text-muted mb-0">Order #O001 for Alice Johnson</p>
@@ -21,7 +21,7 @@ ob_start();
 
 <div class="card shadow-sm mb-4">
     <div class="card-body">
-        <h5 class="mb-3"><i class="bi bi-cart-plus text-primary me-2"></i>Add Product</h5>
+        <h5 class="mb-3"><i class="bi bi-cart-plus text-info me-2"></i>Add Product</h5>
         <hr>
         <form action="" method="post" class="needs-validation" novalidate>
             <input type="hidden" name="order_num" value="O001">
@@ -40,7 +40,7 @@ ob_start();
                 </div>
             </div>
             <hr class="mt-4 mb-3">
-            <button type="submit" class="btn btn-primary"><i class="bi bi-save me-1"></i>Add Product</button>
+            <button type="submit" class="btn btn-info"><i class="bi bi-save me-1"></i>Add Product</button>
             <a href="#" class="btn btn-secondary">Cancel</a>
         </form>
     </div>
@@ -49,7 +49,7 @@ ob_start();
 <div class="card shadow-sm">
     <div class="card-body">
         <div class="d-flex justify-content-between align-items-center mb-3">
-            <h5 class="mb-0"><i class="bi bi-table text-primary me-2"></i>Products in Order</h5>
+            <h5 class="mb-0"><i class="bi bi-table text-info me-2"></i>Products in Order</h5>
             <a href="invoice.php" class="btn btn-success"><i class="bi bi-receipt me-1"></i>View Invoice</a>
         </div>
         <hr>
@@ -77,7 +77,7 @@ ob_start();
                     </tr>
                     <tr><td colspan="5" class="text-center">No products added to this order</td></tr>
                 </tbody>
-                <tfoot><tr><th colspan="3" class="text-end">Grand Total</th><th>$1,200.00</th><th></th></tr></tfoot>
+                <tfoot><tr><th colspan="3" class="text-end">Grand Total</th><th>$40.00</th><th></th></tr></tfoot>
             </table>
         </div>
         <a href="orders.php" class="btn btn-secondary"><i class="bi bi-arrow-left me-1"></i>Back to Orders</a>

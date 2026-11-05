@@ -2,7 +2,7 @@
 ob_start();
 ?>
  
-<div class="card shadow border-0 border-start border-5 border-primary mb-4">
+<div class="card shadow border-0 border-start border-5 border-success mb-4">
     <div class="card-body">
         <div class="row align-items-center">
             <div class="col">
@@ -10,7 +10,7 @@ ob_start();
                 <p class="text-muted mb-0">Order #O001</p>
             </div>
             <div class="col-auto">
-                <button type="button" class="btn btn-primary"><i class="bi bi-printer me-1"></i>Print</button>
+                <button type="button" class="btn btn-success"><i class="bi bi-printer me-1"></i>Print</button>
             </div>
         </div>
     </div>
