@@ -54,8 +54,8 @@ ob_start();
                 </div>
  
                 <div class="col-md-3">
-                    <label for="product_condition" class="form-label">Size <span class="text-danger" aria-hidden="true">*</span></label>
-                    <select name="product_condition" id="product_condition" class="form-select" required>
+                    <label for="product_size" class="form-label">Size <span class="text-danger" aria-hidden="true">*</span></label>
+                    <select name="product_size" id="product_size" class="form-select" required>
                         <option value="">Select Size</option>
                         <option value="XS">XS</option>
                         <option value="S">S</option>
