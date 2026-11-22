@@ -58,7 +58,7 @@
               </div>
                
               <div class="d-inline-block align-middle ms-2 text-start">
-                <h6 class="mb-0 text-nowrap">CEKODOK GORENG</h6>
+                <h6 class="mb-0 text-nowrap">MUHAMMAD IEKRAM</h6>
                 <small class="text-white-50 text-nowrap d-block">a220040@siswa.ukm.edu.my</small>
               </div>
                  
